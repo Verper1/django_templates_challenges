@@ -20,7 +20,7 @@ def _generate_transaction() -> BankTransaction:
         amount=decimal.Decimal(random.randint(1, 100)),
         currency=random.choice(list(Currency)),
         submitted_at=(
-            datetime.datetime(2023, 1, 1)
+            datetime.datetime(2026, 1, 1)
             + datetime.timedelta(seconds=random.randint(0, 365 * 24 * 60 * 60))
         ),
         receiver_id=uuid.uuid4(),
