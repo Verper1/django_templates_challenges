@@ -1,7 +1,7 @@
-import enum
+from django.db import models
 
 
-class Currency(enum.Enum):
+class Currency(models.TextChoices):
     RUB = "RUB"
     USD = "USD"
     AMD = "AMD"
